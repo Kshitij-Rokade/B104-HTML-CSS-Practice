@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Complaint Registration</title>
+</head>
+
+<body style="margin: 0; padding: 20px; font-family: Arial, sans-serif; background-color: #f4f4f4; color: #222;">
+
+    <header style="text-align: center; margin-bottom: 25px;">
+        <h1>Online Complaint Registration</h1>
+        <p>Submit your complaint and we will try to resolve it as soon as possible.</p>
+    </header>
+
+    <main style="max-width: 650px; margin: auto; background-color: white; padding: 25px; border-radius: 8px;">
+
+        <form action="#" method="post" enctype="multipart/form-data">
+
+            <h2>Complaint Details</h2>
+
+            <label for="category"><strong>Complaint Category:</strong></label>
+            <br><br>
+            <select id="category" name="category" required
+                style="width: 100%; padding: 10px; margin-bottom: 18px;">
+                <option value="">Select Category</option>
+                <option value="technical">Technical Issue</option>
+                <option value="payment">Payment Issue</option>
+                <option value="service">Service Complaint</option>
+                <option value="product">Product Complaint</option>
+                <option value="other">Other</option>
+            </select>
+
+            <label for="priority"><strong>Complaint Priority:</strong></label>
+            <br><br>
+            <select id="priority" name="priority" required
+                style="width: 100%; padding: 10px; margin-bottom: 18px;">
+                <option value="">Select Priority</option>
+                <option value="low">Low</option>
+                <option value="medium">Medium</option>
+                <option value="high">High</option>
+                <option value="urgent">Urgent</option>
+            </select>
+
+            <label for="description"><strong>Complaint Description:</strong></label>
+            <br><br>
+            <textarea id="description" name="description" rows="5"
+                placeholder="Describe your complaint in detail..."
+                required
+                style="width: 100%; padding: 10px; box-sizing: border-box; margin-bottom: 18px;"></textarea>
+
+            <label for="attachment"><strong>Upload Attachment:</strong></label>
+            <br><br>
+            <input type="file" id="attachment" name="attachment"
+                accept=".jpg,.jpeg,.png,.pdf"
+                style="margin-bottom: 20px;">
+
+            <hr>
+
+            <h2>Contact Details</h2>
+
+            <label for="fullname"><strong>Full Name:</strong></label>
+            <br><br>
+            <input type="text" id="fullname" name="fullname"
+                placeholder="Enter your full name" required
+                style="width: 100%; padding: 10px; box-sizing: border-box; margin-bottom: 18px;">
+
+            <label for="email"><strong>Email Address:</strong></label>
+            <br><br>
+            <input type="email" id="email" name="email"
+                placeholder="Enter your email" required
+                style="width: 100%; padding: 10px; box-sizing: border-box; margin-bottom: 18px;">
+
+            <label for="phone"><strong>Contact Number:</strong></label>
+            <br><br>
+            <input type="tel" id="phone" name="phone"
+                placeholder="Enter 10-digit mobile number"
+                pattern="[0-9]{10}" maxlength="10" required
+                style="width: 100%; padding: 10px; box-sizing: border-box; margin-bottom: 18px;">
+
+            <hr>
+
+            <h2>Preferred Resolution</h2>
+
+            <label for="resolution"><strong>Preferred Resolution Date:</strong></label>
+            <br><br>
+            <input type="date" id="resolution" name="resolution" required
+                style="padding: 10px; margin-bottom: 20px;">
+
+            <br>
+
+            <label>
+                <input type="checkbox" name="confirmation" required>
+                I confirm that the information provided is correct.
+            </label>
+
+            <br><br>
+
+            <div style="text-align: center;">
+                <button type="submit"
+                    style="background-color: #222; color: white; padding: 12px 25px; border: none; border-radius: 5px; cursor: pointer;">
+                    Submit Complaint
+                </button>
+
+                <button type="reset"
+                    style="background-color: #ddd; color: #222; padding: 12px 25px; border: none; border-radius: 5px; cursor: pointer; margin-left: 8px;">
+                    Reset
+                </button>
+            </div>
+
+        </form>
+
+    </main>
+
+    <footer style="text-align: center; margin-top: 25px; color: #555;">
+        <p>&copy; 2026 Online Complaint Registration Portal. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

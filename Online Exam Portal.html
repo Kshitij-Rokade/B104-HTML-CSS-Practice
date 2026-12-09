@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Examination Portal</title>
+</head>
+
+<body style="margin: 0; padding: 20px; font-family: Arial, sans-serif; background-color: #f1f5f9; color: #222;">
+
+    <!-- Header -->
+    <header style="background-color: #1e3a5f; color: white; text-align: center; padding: 22px; border-radius: 8px; max-width: 850px; margin: auto;">
+        <h1 style="margin: 0;">Online Examination Portal</h1>
+        <p>Test Your Knowledge and Evaluate Your Skills</p>
+    </header>
+
+    <main style="max-width: 850px; margin: 25px auto;">
+
+        <!-- Student Details -->
+        <section style="background-color: white; padding: 22px; border-radius: 8px; margin-bottom: 20px;">
+
+            <h2 style="color: #1e3a5f;">Student Details</h2>
+
+            <form action="#" method="post">
+
+                <label for="name"><strong>Student Name:</strong></label>
+                <br><br>
+                <input type="text" id="name" name="student_name"
+                    placeholder="Enter your full name" required
+                    style="width: 100%; padding: 10px; box-sizing: border-box; margin-bottom: 18px;">
+
+                <label for="roll"><strong>Roll Number:</strong></label>
+                <br><br>
+                <input type="text" id="roll" name="roll_number"
+                    placeholder="Enter your roll number" required
+                    style="width: 100%; padding: 10px; box-sizing: border-box; margin-bottom: 18px;">
+
+                <label for="email"><strong>Email Address:</strong></label>
+                <br><br>
+                <input type="email" id="email" name="email"
+                    placeholder="Enter your email" required
+                    style="width: 100%; padding: 10px; box-sizing: border-box;">
+
+        </section>
+
+        <!-- Examination Instructions -->
+        <section style="background-color: #e0ecff; padding: 20px; border-radius: 8px; margin-bottom: 20px;">
+
+            <h2 style="color: #1e3a5f;">Examination Instructions</h2>
+
+            <ol>
+                <li>Read all questions carefully before answering.</li>
+                <li>All questions are compulsory.</li>
+                <li>Select the correct option for each question.</li>
+                <li>Each question carries 1 mark.</li>
+                <li>Do not refresh the page during the examination.</li>
+                <li>Click the Submit Examination button after completing all questions.</li>
+            </ol>
+
+            <p><strong>Total Questions:</strong> 5</p>
+            <p><strong>Total Marks:</strong> 5</p>
+
+        </section>
+
+        <!-- Examination Questions -->
+        <section style="background-color: white; padding: 22px; border-radius: 8px; margin-bottom: 20px;">
+
+            <h2 style="color: #1e3a5f;">Examination Questions</h2>
+
+            <!-- Question 1 -->
+            <div style="margin-bottom: 25px;">
+                <p><strong>Q1. Which language is used to structure web pages?</strong></p>
+
+                <input type="radio" id="q1a" name="q1" value="HTML" required>
+                <label for="q1a">HTML</label>
+                <br>
+
+                <input type="radio" id="q1b" name="q1" value="Python">
+                <label for="q1b">Python</label>
+                <br>
+
+                <input type="radio" id="q1c" name="q1" value="Java">
+                <label for="q1c">Java</label>
+                <br>
+
+                <input type="radio" id="q1d" name="q1" value="C">
+                <label for="q1d">C</label>
+            </div>
+
+            <hr>
+
+            <!-- Question 2 -->
+            <div style="margin-bottom: 25px;">
+                <p><strong>Q2. Which tag is used to create a hyperlink?</strong></p>
+
+                <input type="radio" id="q2a" name="q2" value="img" required>
+                <label for="q2a">&lt;img&gt;</label>
+                <br>
+
+                <input type="radio" id="q2b" name="q2" value="a">
+                <label for="q2b">&lt;a&gt;</label>
+                <br>
+
+                <input type="radio" id="q2c" name="q2" value="p">
+                <label for="q2c">&lt;p&gt;</label>
+                <br>
+
+                <input type="radio" id="q2d" name="q2" value="table">
+                <label for="q2d">&lt;table&gt;</label>
+            </div>
+
+            <hr>
+
+            <!-- Question 3 -->
+            <div style="margin-bottom: 25px;">
+                <p><strong>Q3. Which of the following are programming languages?</strong></p>
+                <p><small>Select all correct answers.</small></p>
+
+                <input type="checkbox" id="q3a" name="q3[]" value="Python">
+                <label for="q3a">Python</label>
+                <br>
+
+                <input type="checkbox" id="q3b" name="q3[]" value="Java">
+                <label for="q3b">Java</label>
+                <br>
+
+                <input type="checkbox" id="q3c" name="q3[]" value="HTML">
+                <label for="q3c">HTML</label>
+                <br>
+
+                <input type="checkbox" id="q3d" name="q3[]" value="C++">
+                <label for="q3d">C++</label>
+            </div>
+
+            <hr>
+
+            <!-- Question 4 -->
+            <div style="margin-bottom: 25px;">
+                <p><strong>Q4. Which HTML tag is used to insert an image?</strong></p>
+
+                <input type="radio" id="q4a" name="q4" value="image" required>
+                <label for="q4a">&lt;image&gt;</label>
+                <br>
+
+                <input type="radio" id="q4b" name="q4" value="img">
+                <label for="q4b">&lt;img&gt;</label>
+                <br>
+
+                <input type="radio" id="q4c" name="q4" value="picture">
+                <label for="q4c">&lt;picture&gt;</label>
+                <br>
+
+                <input type="radio" id="q4d" name="q4" value="src">
+                <label for="q4d">&lt;src&gt;</label>
+            </div>
+
+            <hr>
+
+            <!-- Question 5 -->
+            <div style="margin-bottom: 25px;">
+                <p><strong>Q5. Which attribute is used to apply inline CSS in HTML?</strong></p>
+
+                <input type="radio" id="q5a" name="q5" value="class" required>
+                <label for="q5a">class</label>
+                <br>
+
+                <input type="radio" id="q5b" name="q5" value="style">
+                <label for="q5b">style</label>
+                <br>
+
+                <input type="radio" id="q5c" name="q5" value="id">
+                <label for="q5c">id</label>
+                <br>
+
+                <input type="radio" id="q5d" name="q5" value="href">
+                <label for="q5d">href</label>
+            </div>
+
+        </section>
+
+        <!-- Submit Section -->
+        <section style="background-color: white; padding: 22px; border-radius: 8px; text-align: center;">
+
+            <p>
+                <input type="checkbox" id="declaration" name="declaration" required>
+                <label for="declaration">
+                    I confirm that I have completed the examination honestly.
+                </label>
+            </p>
+
+            <br>
+
+            <button type="submit"
+                style="background-color: #1e3a5f; color: white; padding: 12px 28px; border: none; border-radius: 5px; cursor: pointer; font-size: 15px;">
+                Submit Examination
+            </button>
+
+            <button type="reset"
+                style="background-color: #e2e8f0; color: #222; padding: 12px 28px; border: none; border-radius: 5px; cursor: pointer; margin-left: 8px; font-size: 15px;">
+                Reset
+            </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer style="background-color: #1e3a5f; color: white; text-align: center; padding: 18px; margin-top: 25px;">
+        <p>&copy; 2026 Online Examination Portal. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kshitij | My Portfolio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+            color: #222;
+        }
+
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 24px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0 0 14px;
+            letter-spacing: 2px;
+        }
+
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        nav ul li {
+            display: inline-block;
+            margin: 0 10px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 1100px;
+            margin: 20px auto;
+            background-color: #fff;
+            padding: 24px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .portfolio-item {
+            margin-bottom: 28px;
+        }
+
+        .portfolio-item img {
+            display: block;
+            width: 100%;
+            max-width: 720px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+
+        .portfolio-item p {
+            margin: 10px 0 0;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: #fff;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        @media (max-width: 700px) {
+            .container {
+                width: 92%;
+                padding: 16px;
+            }
+
+            nav ul li {
+                margin: 6px 8px;
+            }
+
+            .portfolio-item img {
+                height: 210px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header id="home">
+        <h1>KSHITIJ</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="container" id="portfolio">
+            <h2>My Services</h2>
+
+            <div class="portfolio-item">
+                <img
+                    src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1200&q=85"
+                    alt="Video editing workstation with editing software on a monitor">
+                <p>Video Editing</p>
+            </div>
+
+            <div class="portfolio-item">
+                <img
+                    src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=1200&q=85"
+                    alt="Audio mastering studio with mixing console and studio equipment">
+                <p>Audio Mastering</p>
+            </div>
+
+            <div class="portfolio-item">
+                <img
+                    src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1200&q=85"
+                    alt="Professional camera used for video production">
+                <p>Video Production</p>
+            </div>
+        </section>
+
+        <section class="container" id="about">
+            <h2>About</h2>
+            <p>Welcome to my portfolio. I create visual and audio content through video editing, audio mastering and video production.</p>
+        </section>
+
+        <section class="container" id="contact">
+            <h2>Contact</h2>
+            <p>For enquiries and collaborations, get in touch.</p>
+            <p><a href="mailto:rokadekshitij514@gmail.com">Email Here</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 @KshitijRokade</p>
+    </footer>
+</body>
+</html>

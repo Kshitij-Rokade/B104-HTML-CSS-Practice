@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Appointment Booking</title>
+</head>
+
+<body style="margin: 0; padding: 20px; font-family: Arial, sans-serif; background-color: #f4f4f4; color: #222;">
+
+    <header style="text-align: center; margin-bottom: 25px;">
+        <h1>Hospital Appointment Booking</h1>
+        <p>Book your appointment with our experienced doctors.</p>
+    </header>
+
+    <main style="max-width: 650px; margin: auto; background-color: white; padding: 25px; border-radius: 8px;">
+
+        <form action="#" method="post">
+
+            <h2>Patient Details</h2>
+
+            <label for="name"><strong>Patient Full Name:</strong></label>
+            <br><br>
+            <input type="text" id="name" name="name"
+                placeholder="Enter your full name" required
+                style="width: 100%; padding: 10px; box-sizing: border-box; margin-bottom: 18px;">
+
+            <label for="age"><strong>Age:</strong></label>
+            <br><br>
+            <input type="number" id="age" name="age"
+                min="1" max="120" placeholder="Enter your age" required
+                style="width: 100%; padding: 10px; box-sizing: border-box; margin-bottom: 18px;">
+
+            <label><strong>Gender:</strong></label>
+            <br><br>
+            <input type="radio" id="male" name="gender" value="Male" required>
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+
+            <input type="radio" id="other" name="gender" value="Other">
+            <label for="other">Other</label>
+
+            <br><br>
+
+            <label for="phone"><strong>Contact Number:</strong></label>
+            <br><br>
+            <input type="tel" id="phone" name="phone"
+                placeholder="Enter 10-digit mobile number"
+                pattern="[0-9]{10}" maxlength="10" required
+                style="width: 100%; padding: 10px; box-sizing: border-box; margin-bottom: 18px;">
+
+            <label for="email"><strong>Email Address:</strong></label>
+            <br><br>
+            <input type="email" id="email" name="email"
+                placeholder="Enter your email address" required
+                style="width: 100%; padding: 10px; box-sizing: border-box; margin-bottom: 18px;">
+
+            <hr>
+
+            <h2>Appointment Details</h2>
+
+            <label for="department"><strong>Select Department:</strong></label>
+            <br><br>
+            <select id="department" name="department" required
+                style="width: 100%; padding: 10px; margin-bottom: 18px;">
+                <option value="">Select Department</option>
+                <option value="cardiology">Cardiology</option>
+                <option value="neurology">Neurology</option>
+                <option value="orthopedics">Orthopedics</option>
+                <option value="dermatology">Dermatology</option>
+                <option value="dentistry">Dentistry</option>
+                <option value="general">General Medicine</option>
+                <option value="pediatrics">Pediatrics</option>
+            </select>
+
+            <label for="doctor"><strong>Select Doctor:</strong></label>
+            <br><br>
+            <select id="doctor" name="doctor" required
+                style="width: 100%; padding: 10px; margin-bottom: 18px;">
+                <option value="">Select Doctor</option>
+                <option value="dr-sharma">Dr. Rahul Sharma</option>
+                <option value="dr-patil">Dr. Priya Patil</option>
+                <option value="dr-verma">Dr. Amit Verma</option>
+                <option value="dr-joshi">Dr. Neha Joshi</option>
+                <option value="dr-singh">Dr. Vikram Singh</option>
+            </select>
+
+            <label for="date"><strong>Appointment Date:</strong></label>
+            <br><br>
+            <input type="date" id="date" name="appointment_date" required
+                style="padding: 10px; margin-bottom: 18px;">
+
+            <br><br>
+
+            <label for="time"><strong>Preferred Appointment Time:</strong></label>
+            <br><br>
+            <select id="time" name="appointment_time" required
+                style="width: 100%; padding: 10px; margin-bottom: 18px;">
+                <option value="">Select Time</option>
+                <option value="09:00">09:00 AM</option>
+                <option value="10:00">10:00 AM</option>
+                <option value="11:00">11:00 AM</option>
+                <option value="12:00">12:00 PM</option>
+                <option value="14:00">02:00 PM</option>
+                <option value="15:00">03:00 PM</option>
+                <option value="16:00">04:00 PM</option>
+            </select>
+
+            <hr>
+
+            <h2>Medical Information</h2>
+
+            <label for="symptoms"><strong>Describe Your Symptoms:</strong></label>
+            <br><br>
+            <textarea id="symptoms" name="symptoms" rows="4"
+                placeholder="Describe your current symptoms..."
+                required
+                style="width: 100%; padding: 10px; box-sizing: border-box; margin-bottom: 18px;"></textarea>
+
+            <label for="history"><strong>Previous Medical History:</strong></label>
+            <br><br>
+            <textarea id="history" name="medical_history" rows="4"
+                placeholder="Mention previous illnesses, surgeries or treatments..."
+                style="width: 100%; padding: 10px; box-sizing: border-box; margin-bottom: 18px;"></textarea>
+
+            <label for="medication"><strong>Are you currently taking any medication?</strong></label>
+            <br><br>
+            <input type="text" id="medication" name="medication"
+                placeholder="Enter medication details (if any)"
+                style="width: 100%; padding: 10px; box-sizing: border-box; margin-bottom: 18px;">
+
+            <hr>
+
+            <p>
+                <input type="checkbox" id="confirmation" name="confirmation" required>
+                <label for="confirmation">
+                    I confirm that the information provided is correct.
+                </label>
+            </p>
+
+            <br>
+
+            <div style="text-align: center;">
+                <button type="submit"
+                    style="background-color: #222; color: white; padding: 12px 25px; border: none; border-radius: 5px; cursor: pointer;">
+                    Book Appointment
+                </button>
+
+                <button type="reset"
+                    style="background-color: #ddd; color: #222; padding: 12px 25px; border: none; border-radius: 5px; cursor: pointer; margin-left: 8px;">
+                    Reset
+                </button>
+            </div>
+
+        </form>
+
+    </main>
+
+    <footer style="text-align: center; margin-top: 25px; color: #555;">
+        <p>&copy; 2026 Hospital Appointment Booking. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
